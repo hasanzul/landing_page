@@ -1,60 +1,33 @@
-<section>
-  
+<section class="filter-container">
+  <h2>Filter Produk</h2>
+  <div>
+    <label for="category">Kategori:</label>
+    <select id="category">
+      <option value="">Semua</option>
+      <option value="web">Web Development</option>
+      <option value="data">Data Science</option>
+      <option value="design">Desain Grafis</option>
+    </select>
 
-<!--filter-->
-<div class="filter-section">
-  <h3>filter produk</h3>
+    <label for="priceRange">Rentang Harga:</label>
+    <select id="priceRange">
+      <option value="">Semua</option>
+      <option value="0-100">Rp0 - Rp100.000</option>
+      <option value="100-500">Rp100.000 - Rp500.000</option>
+      <option value="500+">Rp500.000+</option>
+    </select>
 
-  <lebel for='product-list'> Harga :
-   <select id="product"
-    <option value="">semua</option>
-    <option value="murah">dibawah 100k</option
-    <option value="sedang">100k-500k</option>
-    <option value="mahal">500k-1000k</option>
-    <option value="mahal">1000k-2000k</option>
-  </lebel>
-
-<br><br>
-
-  <lebel> warna :
-   <select id="filterwarna"
-    <option value="">semua</option>
-    <option value="nevi">nevi</option
-    <option value="armi">armi</option>
-    <option value="merah">merah</option>
-    <option value="biru">biru</option>
-  </lebel>
-
-<br><br>
-
-  <lebel> gender :
-   <select id="filtergender"
-    <option value="">semua</option>
-    <option value="pria">pria</option
-    <option value="wanita">wanita</option>
-    <option value="baby">baby</option>
-  </lebel>
-
-<br><br>
-
-  <lebel> tipe :
-   <select id="filtertipe"
-    <option value="">semua</option>
-    <option value="pria">pribadi</option
-    <option value="wanita">kelompok</option>
-  </lebel>
-
-  <!-- Produk -->
-  <div class="products" id="produkList">
-    <div class="product" data-harga="murah" data-warna="merah" data-gender="pria" data-tipe="pribadi">Produk A - Rp50K</div>
-    <div class="product" data-harga="sedang" data-warna="biru" data-gender="wanita" data-tipe="pribadi">Produk B - Rp200K</div>
-    <div class="product" data-harga="mahal" data-warna="hitam" data-gender="pria" data-tipe="kelompok">Produk C - Rp700K</div>
-    <div class="product" data-harga="murah" data-warna="biru" data-gender="wanita" data-tipe="kelompok">Produk D - Rp80K</div>
+    <label for="rating">Rating Minimum:</label>
+    <select id="rating">
+      <option value="">Semua</option>
+      <option value="4">4 bintang & ke atas</option>
+      <option value="3">3 bintang & ke atas</option>
+      <option value="2">2 bintang & ke atas</option>
+      <option value="1">1 bintang & ke atas</option>
+    </select>
+    <button id="applyFilters">Terapkan Filter</button>
+    <button id="resetFilters">Atur Ulang</button>
   </div>
-
-  <script src="script.js">
-    
-  </script>
-
-</div>
+  <div class="products" id="produkList"></div>
+  <script src="index.js"></script>
 </section>
